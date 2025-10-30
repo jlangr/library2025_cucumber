@@ -1,0 +1,4 @@
+rootProject.name='library_Java17_JUnit5'
+
+include 'acceptanceTests'
+include 'library'
